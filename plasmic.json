@@ -260,7 +260,7 @@
     {
       "projectId": "etNoGEpWqXwnH24g7LJQWF",
       "projectApiToken": "mJqaQHkpT3pOOWHzwyE2MxDGhBgozcXLEkv3zzax2c6vTcMMUc3Unyf553XmGa7VdlYLAJSzynKxTcTqtvYQ",
-      "projectName": "Light SaaS landing page",
+      "projectName": "Kinect Website Beta",
       "version": "latest",
       "cssFilePath": "plasmic/light_saa_s_landing_page/plasmic.module.css",
       "components": [
@@ -638,6 +638,16 @@
           "id": "RI6Ag1okqDVL",
           "name": "price-background.svg",
           "filePath": "../public/plasmic/light_saa_s_landing_page/images/priceBackgroundSvg.svg"
+        },
+        {
+          "id": "l4bZ6CWl2iHu",
+          "name": "Group Photo 2023.png",
+          "filePath": "../public/plasmic/kinect_website_beta/images/groupPhoto2023Png.png"
+        },
+        {
+          "id": "WBZCt3FcSFvC",
+          "name": "Kinect Logo.svg",
+          "filePath": "../public/plasmic/kinect_website_beta/images/kinectLogoSvg.svg"
         }
       ],
       "indirect": false,

@@ -222,7 +222,7 @@ function PlasmicHomepage__RenderFunc(props: {
                     sty.h1___9Vbnc
                   )}
                 >
-                  {"Welcome to the new technology of the future."}
+                  {"Welcome to Kinect Academy"}
                 </h1>
                 <div
                   className={classNames(
@@ -302,9 +302,9 @@ function PlasmicHomepage__RenderFunc(props: {
               displayWidth={"auto"}
               loading={"lazy"}
               src={{
-                src: "/plasmic/light_saa_s_landing_page/images/heroImgPng.png",
-                fullWidth: 2280,
-                fullHeight: 1400,
+                src: "/plasmic/kinect_website_beta/images/groupPhoto2023Png.png",
+                fullWidth: 3799,
+                fullHeight: 1995,
                 aspectRatio: undefined
               }}
             />

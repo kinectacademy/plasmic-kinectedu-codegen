@@ -206,16 +206,16 @@ function PlasmicLogo__RenderFunc(props: {
         src={
           hasVariant($state, "largeLogo", "largeLogo")
             ? {
-                src: "/plasmic/light_saa_s_landing_page/images/logoSvg.svg",
-                fullWidth: 300,
-                fullHeight: 61,
-                aspectRatio: 4.92
+                src: "/plasmic/kinect_website_beta/images/kinectLogoSvg.svg",
+                fullWidth: 3000,
+                fullHeight: 610,
+                aspectRatio: undefined
               }
             : {
-                src: "/plasmic/light_saa_s_landing_page/images/logoSvg.svg",
-                fullWidth: 300,
-                fullHeight: 61,
-                aspectRatio: 4.92
+                src: "/plasmic/kinect_website_beta/images/kinectLogoSvg.svg",
+                fullWidth: 3000,
+                fullHeight: 610,
+                aspectRatio: undefined
               }
         }
       />
